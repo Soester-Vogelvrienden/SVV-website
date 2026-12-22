@@ -5,6 +5,32 @@ eleventyNavigation:
   order: 20
   key: Agenda
 ---
+## AGENDA 2027
+
+\*al onze bijeenkomsten vinden plaats in ons clubgebouw [¨Vogelzang¨ op de Molenstraat 8D te Soest](https://g.co/kgs/kVxWBHS)
+| **Datum** |                    |
+| --------- | ------------------ |
+| 4 januari | Nieuwjaarsreceptie |
+| 1 februari| Ledenvergadering   |
+| 1 maart   | Jaarvergadering    |
+| 7 maart   | Vogelbeurs         |
+| 20 maart  | Paasbingo          |
+| 5 april   | Ledenvergadering   |
+| 11 april  | Vroege vogelwandeling |
+| 3  mei    | Ledenvergadering   |
+| 4 mei     | Grote voorjaarsschoonmaak |
+| 7 juni    | Informele ledenavond |
+| 6 september | Ledenvergadering |
+| 11 september | BBQ  |
+| 3 oktober | Vogelbeurs         |
+| 4 oktober | Ledenvergadering - Tafelkeuring (voor alle vogelsoorten)|
+| 1 november | Ledenvergadering - voorbereiding onderlinge TT |
+| 22-29 november | Onderlinge Tentoonstelling |
+| 6 december | Ledenvergadering |
+| 18 december | Kerstbingo |
+| 3 januari 2027 | Nieuwjaarsreceptie |
+
+
 ## AGENDA 2026
 
 \*al onze bijeenkomsten vinden plaats in ons clubgebouw [¨Vogelzang¨ op de Molenstraat 8D te Soest](https://g.co/kgs/kVxWBHS)
