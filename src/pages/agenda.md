@@ -28,7 +28,7 @@ eleventyNavigation:
 | 22-29 november | Onderlinge Tentoonstelling |
 | 6 december | Ledenvergadering |
 | 18 december | Kerstbingo |
-| 3 januari 2027 | Nieuwjaarsreceptie |
+| 3 januari 2028 | Nieuwjaarsreceptie |
 
 
 ## AGENDA 2026
